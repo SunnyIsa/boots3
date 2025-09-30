@@ -1,0 +1,27 @@
+.padre{
+    background-color: blueviolet;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 7fr 2fr;
+    grid-template-rows: 1fr 5fr 1fr;
+}
+.padre .menu{
+    background-color: cornflowerblue;
+    grid-column:1/3 ;
+    grid-row: 1/2;
+}
+.padre .contenido{
+    background-color: cadetblue;
+    grid-column:1/2 ;
+    grid-row: 2/3;
+}
+.padre .ads{
+    background-color: cadetblue;
+    grid-column:2/3 ;
+    grid-row: 2/3;
+}
+.padre .pie{
+    background-color: cornflowerblue;
+    grid-column:1/3 ;
+    grid-row: 3/4;
+}
